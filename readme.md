@@ -5,3 +5,5 @@ I am just learning C, and i want to share my first program!
 '''bash
 gcc -Wall -Wextra poleznaeng.c -o roman
 ./roman
+# P.S.
+Launch only in terminal!
